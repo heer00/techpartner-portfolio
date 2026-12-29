@@ -1,0 +1,25 @@
+import type { MetadataRoute } from "next";
+import { SITE_CONFIG } from "@/data/site";
+import { PROJECTS } from "@/data/projects";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = "2026-12-30";
+
+  const staticRoutes = ["", "/services", "/work", "/about", "/contact"].map(
+    (route) => ({
+      url: `${SITE_CONFIG.url}${route}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: route === "" ? 1 : 0.8,
+    })
+  );
+
+  const projectRoutes = PROJECTS.map((project) => ({
+    url: `${SITE_CONFIG.url}/work/${project.slug}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...projectRoutes];
+}

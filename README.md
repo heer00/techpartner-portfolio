@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TechPartner — Creative Technology Studio Website
+
+Flagship website for **TechPartner**, a three-member creative technology and software development studio.
+
+> *"Your ideas. Our technology. Better possibilities."*
+
+## Tech Stack
+
+- **Framework:** Next.js (App Router) + TypeScript
+- **Styling:** Tailwind CSS v4 with custom dark design tokens (`#101014`, `#1C1C22`, `#A5F36B`, `#F2F0EA`, `#A3A3AD`, `#303038`)
+- **Typography:** Space Grotesk, Instrument Serif, Inter, JetBrains Mono (via `next/font/google`)
+- **Motion:** Framer Motion + GSAP (`ScrollTrigger`) + Lenis smooth scroll (all respecting `prefers-reduced-motion`)
+- **Icons:** Lucide React
+
+## Routes
+
+| Route | Description |
+| --- | --- |
+| `/` | Flagship home page (Hero with interactive console, Intro & marquee, Services bento, Selected Work demos, GSAP 4-step Approach timeline, Connected 3-member Team, Final CTA) |
+| `/services` | Alternating deep-dive sections for all 7 services with interactive UI previews & accordions |
+| `/work` | Interactive concept portfolio with animated category filters |
+| `/work/[slug]` | Dedicated concept detail views (`nexora`, `flowdesk`, `aura-commerce`, `lumio`, `taskpilot`) |
+| `/about` | Studio philosophy, 3-member connected team showcase, and technology matrix |
+| `/contact` | Configurable Google Form embed (`[GOOGLE_FORM_URL]`) + direct email (`[BUSINESS_EMAIL]`) |
+| `/sitemap.xml` | Auto-generated SEO sitemap |
+| `/robots.txt` | Auto-generated robots configuration |
+
+> **Note:** All five showcase projects (**Nexora**, **FlowDesk**, **Aura Commerce**, **Lumio**, **TaskPilot**) are fictional demonstration concepts and are explicitly labeled as such in the UI.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Configuration & Editing Content
 
-To learn more about Next.js, take a look at the following resources:
+Copy `.env.example` to `.env.local` and supply your real endpoints:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```env
+NEXT_PUBLIC_SITE_URL="https://yourdomain.com"
+NEXT_PUBLIC_GOOGLE_FORM_URL="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform?embedded=true"
+NEXT_PUBLIC_BUSINESS_EMAIL="hello@yourdomain.com"
+NEXT_PUBLIC_GITHUB_URL="https://github.com/..."
+NEXT_PUBLIC_LINKEDIN_URL="https://linkedin.com/company/..."
+NEXT_PUBLIC_X_URL="https://x.com/..."
+NEXT_PUBLIC_DRIBBBLE_URL="https://dribbble.com/..."
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All copy and structured data live in `src/data/`:
 
-## Deploy on Vercel
+- `src/data/site.ts` — Brand metadata, contact placeholders, socials, process steps, principles
+- `src/data/services.ts` — All 7 service definitions
+- `src/data/projects.ts` — Concept portfolio projects
+- `src/data/team.ts` — Editable 3-member team placeholders (`Team Member 01–03`) & tech stack matrix
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Keyboard Shortcut
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Press `Cmd + K` (macOS) or `Ctrl + K` (Windows/Linux) anywhere on the site to open the quick-jump command palette.
