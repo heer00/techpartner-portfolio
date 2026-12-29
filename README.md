@@ -26,6 +26,9 @@ Flagship website for **TechPartner**, a three-member creative technology and sof
 | `/option-2` | **Option 02 — Monolith** (Swiss Editorial / Neo-Brutalist Gallery) |
 | `/option-3` | **Option 03 — Prism** (Spatial Aurora / Glassmorphic Lab) |
 | `/option-4` | **Option 04 — Forge** (Kinetic Terminal / Industrial Instrument) |
+| `/option-5` | **Option 05 — Float** (Scrolling Parallax & Floating Drift) |
+| `/option-6` | **Option 06 — Keynote** (Cinematic Product Launch Page) |
+| `/option-7` | **Option 07 — Vercel Concept** (Live embedded preview of `company-portfolio-theta-kohl.vercel.app`) |
 | `/sitemap.xml` | Auto-generated SEO sitemap |
 | `/robots.txt` | Auto-generated robots configuration |
 

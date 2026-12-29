@@ -10,6 +10,7 @@ export interface DesignConcept {
   signatureElement: string;
   description: string;
   isCurrentDefault?: boolean;
+  externalUrl?: string;
 }
 
 export const DESIGN_CONCEPTS: DesignConcept[] = [
@@ -65,5 +66,45 @@ export const DESIGN_CONCEPTS: DesignConcept[] = [
     signatureElement: "Patch-Bay Stack Builder & Blueprint Monitor",
     description:
       "Teenage Engineering-inspired hardware aesthetic with phosphor amber LEDs, interactive CLI hero tabs, and ID-badge team passes.",
+  },
+  {
+    id: "float",
+    number: "05",
+    name: "Float",
+    subtitle: "Scrolling Parallax / Floating Drift",
+    href: "/option-5",
+    palette: ["#0D0D11", "#15151B", "#5EEAD4", "#FB7185"],
+    typography: "Split Grotesk + Editorial Serif Italic",
+    motionStyle: "Scroll-Linked Parallax & Levitation",
+    signatureElement: "Opposite-Track Ribbons & Vertical Scroll Spine",
+    description:
+      "Multi-depth parallax hero artifacts, sticky services narrative, opposite-direction project ribbons, and gently levitating team cards.",
+  },
+  {
+    id: "keynote",
+    number: "06",
+    name: "Keynote",
+    subtitle: "Cinematic Product Launch Page",
+    href: "/option-6",
+    palette: ["#050507", "#0E1015", "#D4FF4D", "#F5F7FA"],
+    typography: "Monumental Launch Grotesk + Serif Accent",
+    motionStyle: "Spotlight Reveal & Expanding Stage",
+    signatureElement: "Keynote Stage Viewport & Build-Track Selector",
+    description:
+      "Apple/Linear-inspired studio debut with overhead spotlight glow, scroll-expanding showcase frame, feature chapters, and launch invite CTA.",
+  },
+  {
+    id: "vercel-live",
+    number: "07",
+    name: "Vercel Concept",
+    subtitle: "External Live Deployment (Preview)",
+    href: "/option-7",
+    palette: ["#111827", "#1F2937", "#60A5FA", "#F9FAFB"],
+    typography: "Live Deployed Site (Embedded)",
+    motionStyle: "Interactive External Preview",
+    signatureElement: "Responsive Device Switcher & Live Embed",
+    description:
+      "Live preview of company-portfolio-theta-kohl.vercel.app — websites for shops, startups, charities, and companies (Ahmedabad).",
+    externalUrl: "https://company-portfolio-theta-kohl.vercel.app/",
   },
 ];

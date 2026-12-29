@@ -103,7 +103,7 @@ export function ConceptSwitcher() {
                 className="flex items-center justify-center gap-2 rounded-xl px-3 py-2 font-mono text-[10px] uppercase tracking-[0.12em] text-[#A5F36B] transition hover:bg-[#1C1C22]"
               >
                 <LayoutGrid className="h-3.5 w-3.5" />
-                <span>Compare All 4 Options</span>
+                <span>Compare All 7 Options</span>
               </Link>
             </div>
           </motion.div>
@@ -114,13 +114,13 @@ export function ConceptSwitcher() {
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
-        aria-label="Switch between 4 TechPartner design concepts"
+        aria-label="Switch between 7 TechPartner design concepts"
         className="group inline-flex items-center gap-2.5 rounded-full border border-[#303038] bg-[#101014]/92 px-3.5 py-2 text-xs text-[#F2F0EA] shadow-[0_12px_36px_-10px_rgba(0,0,0,0.8)] backdrop-blur-xl transition hover:border-[#A5F36B]/60 cursor-pointer"
       >
         <Palette className="h-3.5 w-3.5 text-[#A5F36B]" />
         <span className="font-mono text-[11px] uppercase tracking-[0.1em]">
           {pathname === "/concepts"
-            ? "4 Options"
+            ? "7 Options"
             : `Opt ${activeConcept.number} · ${activeConcept.name}`}
         </span>
       </button>

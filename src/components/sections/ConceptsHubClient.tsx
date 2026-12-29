@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Layers, Sparkles, Terminal, Type } from "lucide-react";
+import { ArrowUpRight, Globe, Layers, Play, Sparkles, Terminal, Type, Wind } from "lucide-react";
 import { DESIGN_CONCEPTS } from "@/data/concepts";
 import { SITE_CONFIG } from "@/data/site";
 import { Reveal, SectionEyebrow } from "@/components/ui/Reveal";
@@ -12,17 +12,20 @@ const previewIcons = {
   monolith: Type,
   prism: Sparkles,
   forge: Terminal,
+  float: Wind,
+  keynote: Play,
+  "vercel-live": Globe,
 };
 
 export function ConceptsHubClient() {
   return (
     <div className="min-h-screen bg-[#101014] pt-32 pb-28 sm:pt-40">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <SectionEyebrow index="EXPLORE" label="4 Design Directions · Same Content" />
+        <SectionEyebrow index="EXPLORE" label="7 Design Directions · Compare Live" />
         <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5.4vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#F2F0EA]">
           One studio.{" "}
           <span className="font-serif font-normal italic text-[#A5F36B]">
-            Four distinct
+            Seven distinct
           </span>{" "}
           creative worlds.
         </h1>
@@ -86,6 +89,32 @@ export function ConceptsHubClient() {
                           backgroundImage:
                             "radial-gradient(rgba(245,166,35,0.4) 1px, transparent 1px)",
                           backgroundSize: "16px 16px",
+                        }}
+                      />
+                    )}
+                    {concept.id === "float" && (
+                      <>
+                        <div className="pointer-events-none absolute -top-10 -left-8 h-40 w-40 rounded-full bg-[#5EEAD4]/28 blur-3xl" />
+                        <div className="pointer-events-none absolute -right-10 -bottom-10 h-44 w-44 rounded-full bg-[#FB7185]/26 blur-3xl" />
+                      </>
+                    )}
+                    {concept.id === "keynote" && (
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-0 top-0 h-44"
+                        style={{
+                          background:
+                            "radial-gradient(ellipse 65% 75% at 50% 0%, rgba(212,255,77,0.22), transparent 72%)",
+                        }}
+                      />
+                    )}
+                    {concept.id === "vercel-live" && (
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 opacity-35"
+                        style={{
+                          background:
+                            "radial-gradient(circle at 80% 20%, rgba(96,165,250,0.45), transparent 55%)",
                         }}
                       />
                     )}
@@ -212,7 +241,7 @@ export function ConceptsHubClient() {
 
         <p className="mt-14 text-center font-mono text-[11px] text-[#6f6f79]">
           {SITE_CONFIG.tagline} — Use the floating bottom-right switcher on any page to
-          jump between all four options.
+          jump between all seven options.
         </p>
       </div>
     </div>
