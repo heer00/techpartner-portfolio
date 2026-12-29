@@ -12,6 +12,7 @@ import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvide
 import { CustomCursor } from "@/components/ui/CustomCursor";
 import { Navigation } from "@/components/layout/Navigation";
 import { Footer } from "@/components/layout/Footer";
+import { ConceptSwitcher } from "@/components/ui/ConceptSwitcher";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
@@ -95,6 +96,7 @@ export default function RootLayout({
                 </main>
                 <Footer />
               </div>
+              <ConceptSwitcher />
             </SmoothScrollProvider>
           </MotionProvider>
         </ThemeProvider>

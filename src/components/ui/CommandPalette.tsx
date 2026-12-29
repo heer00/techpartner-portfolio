@@ -17,6 +17,7 @@ import {
 import { SITE_CONFIG } from "@/data/site";
 import { SERVICES } from "@/data/services";
 import { PROJECTS } from "@/data/projects";
+import { DESIGN_CONCEPTS } from "@/data/concepts";
 import { useTheme } from "@/components/providers/ThemeProvider";
 
 interface CommandItem {
@@ -65,6 +66,22 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
         sublabel: item.href,
         href: item.href,
         icon: "page" as const,
+      })),
+      {
+        id: "concept-hub",
+        group: "Design Options",
+        label: "Compare All 4 Concepts",
+        sublabel: "/concepts",
+        href: "/concepts",
+        icon: "page" as const,
+      },
+      ...DESIGN_CONCEPTS.map((c) => ({
+        id: `concept-${c.id}`,
+        group: "Design Options",
+        label: `Option ${c.number} · ${c.name}`,
+        sublabel: c.subtitle,
+        href: c.href,
+        icon: "project" as const,
       })),
       ...SERVICES.map((svc) => ({
         id: `svc-${svc.id}`,

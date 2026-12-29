@@ -5,7 +5,17 @@ import { PROJECTS } from "@/data/projects";
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = "2026-12-30";
 
-  const staticRoutes = ["", "/services", "/work", "/about", "/contact"].map(
+  const staticRoutes = [
+    "",
+    "/services",
+    "/work",
+    "/about",
+    "/contact",
+    "/concepts",
+    "/option-2",
+    "/option-3",
+    "/option-4",
+  ].map(
     (route) => ({
       url: `${SITE_CONFIG.url}${route}`,
       lastModified,
