@@ -121,4 +121,30 @@ export const DESIGN_CONCEPTS: DesignConcept[] = [
       "Live preview of company-portfolio-3d.vercel.app starting at option-1.html (Main Street), with instant tabs for Six Sides, Colour Dust, Marble Run, Kite Day, and Open Layers.",
     externalUrl: "https://company-portfolio-3d.vercel.app/option-1.html",
   },
+  {
+    id: "atelier",
+    number: "09",
+    name: "Atelier",
+    subtitle: "Light-Only Storyline / Emerald & Gold",
+    href: "/option-9",
+    palette: ["#FAF6F0", "#16362B", "#A97E3D", "#9B4A3C"],
+    typography: "Space Grotesk + Instrument Serif Italic",
+    motionStyle: "Scroll-Drawn Thread & Floating Chapters",
+    signatureElement: "Chapter Tracker Dock & Parallax Plates",
+    description:
+      "Strictly light-theme editorial monograph in warm ivory silk, British racing emerald, champagne gold, and terracotta—guided chapter by chapter on scroll.",
+  },
+  {
+    id: "aurelia",
+    number: "10",
+    name: "Aurelia",
+    subtitle: "Light-Only Launch / Sapphire & Brass",
+    href: "/option-10",
+    palette: ["#FDFCFB", "#0E1E38", "#B08A4E", "#6E2334"],
+    typography: "Grand Display Grotesk + Classical Serif",
+    motionStyle: "Unveiling Hero & Expanding Plinth",
+    signatureElement: "Launch Suite Selector & Plinth Stage",
+    description:
+      "Strictly light-theme private-client launch page pairing gallery pearl, midnight sapphire, antique brass, and deep merlot with serene unveiling motion.",
+  },
 ];

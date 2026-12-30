@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Box, Globe, Layers, Play, Sparkles, Terminal, Type, Wind } from "lucide-react";
+import { ArrowUpRight, BookOpen, Box, Crown, Globe, Layers, Play, Sparkles, Terminal, Type, Wind } from "lucide-react";
 import { DESIGN_CONCEPTS } from "@/data/concepts";
 import { SITE_CONFIG } from "@/data/site";
 import { Reveal, SectionEyebrow } from "@/components/ui/Reveal";
@@ -16,17 +16,21 @@ const previewIcons = {
   keynote: Play,
   "vercel-live": Globe,
   "3d-scenes": Box,
+  atelier: BookOpen,
+  aurelia: Crown,
 };
+
+const LIGHT_SWATCH_IDS = new Set(["monolith", "atelier", "aurelia"]);
 
 export function ConceptsHubClient() {
   return (
     <div className="min-h-screen bg-[#101014] pt-32 pb-28 sm:pt-40">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <SectionEyebrow index="EXPLORE" label="8 Design Directions · Compare Live" />
+        <SectionEyebrow index="EXPLORE" label="10 Design Directions · Compare Live" />
         <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5.4vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#F2F0EA]">
           One studio.{" "}
           <span className="font-serif font-normal italic text-[#A5F36B]">
-            Eight distinct
+            Ten distinct
           </span>{" "}
           creative worlds.
         </h1>
@@ -125,20 +129,42 @@ export function ConceptsHubClient() {
                         <div className="pointer-events-none absolute -bottom-10 left-8 h-36 w-36 rounded-full bg-[#FFB01F]/30 blur-3xl" />
                       </>
                     )}
+                    {concept.id === "atelier" && (
+                      <>
+                        <div
+                          aria-hidden="true"
+                          className="pointer-events-none absolute inset-0 opacity-45"
+                          style={{
+                            backgroundImage:
+                              "linear-gradient(to right, rgba(169,126,61,0.18) 1px, transparent 1px)",
+                            backgroundSize: "20% 100%",
+                          }}
+                        />
+                        <div className="pointer-events-none absolute -top-10 right-6 h-40 w-40 rounded-full bg-[#A97E3D]/22 blur-3xl" />
+                      </>
+                    )}
+                    {concept.id === "aurelia" && (
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-0 top-0 h-44"
+                        style={{
+                          background:
+                            "radial-gradient(ellipse 70% 80% at 50% 0%, rgba(176,138,78,0.28), transparent 74%)",
+                        }}
+                      />
+                    )}
 
                     <div className="relative z-10 flex items-center justify-between">
                       <span
                         className="inline-flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em]"
                         style={{
-                          borderColor:
-                            concept.id === "monolith"
-                              ? "rgba(14,14,13,0.25)"
-                              : "rgba(255,255,255,0.16)",
-                          color: concept.id === "monolith" ? "#0E0E0D" : "#F2F0EA",
-                          backgroundColor:
-                            concept.id === "monolith"
-                              ? "rgba(255,255,255,0.55)"
-                              : "rgba(0,0,0,0.25)",
+                          borderColor: LIGHT_SWATCH_IDS.has(concept.id)
+                            ? "rgba(14,14,13,0.18)"
+                            : "rgba(255,255,255,0.16)",
+                          color: LIGHT_SWATCH_IDS.has(concept.id) ? "#141418" : "#F2F0EA",
+                          backgroundColor: LIGHT_SWATCH_IDS.has(concept.id)
+                            ? "rgba(255,255,255,0.72)"
+                            : "rgba(0,0,0,0.25)",
                         }}
                       >
                         <Icon className="h-3 w-3" style={{ color: concept.palette[2] }} />
@@ -161,7 +187,9 @@ export function ConceptsHubClient() {
                         <div
                           className="font-display text-4xl font-semibold tracking-[-0.04em] sm:text-5xl"
                           style={{
-                            color: concept.id === "monolith" ? "#0E0E0D" : "#F2F0EA",
+                            color: LIGHT_SWATCH_IDS.has(concept.id)
+                              ? concept.palette[1]
+                              : "#F2F0EA",
                           }}
                         >
                           {concept.name}
@@ -170,10 +198,9 @@ export function ConceptsHubClient() {
                         <div
                           className="mt-1 font-mono text-[10px] uppercase tracking-[0.14em]"
                           style={{
-                            color:
-                              concept.id === "monolith"
-                                ? "rgba(14,14,13,0.65)"
-                                : "rgba(242,240,234,0.65)",
+                            color: LIGHT_SWATCH_IDS.has(concept.id)
+                              ? "rgba(20,20,24,0.68)"
+                              : "rgba(242,240,234,0.65)",
                           }}
                         >
                           {concept.subtitle}
@@ -186,7 +213,10 @@ export function ConceptsHubClient() {
                         style={{
                           backgroundColor: concept.palette[2],
                           color:
-                            concept.id === "monolith" || concept.id === "prism"
+                            concept.id === "monolith" ||
+                            concept.id === "prism" ||
+                            concept.id === "atelier" ||
+                            concept.id === "aurelia"
                               ? "#FFFFFF"
                               : "#0B0B0E",
                         }}
@@ -248,7 +278,7 @@ export function ConceptsHubClient() {
 
         <p className="mt-14 text-center font-mono text-[11px] text-[#6f6f79]">
           {SITE_CONFIG.tagline} — Use the floating bottom-right switcher on any page to
-          jump between all eight options.
+          jump between all ten options.
         </p>
       </div>
     </div>
