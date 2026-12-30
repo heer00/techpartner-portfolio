@@ -107,4 +107,18 @@ export const DESIGN_CONCEPTS: DesignConcept[] = [
       "Live preview of company-portfolio-theta-kohl.vercel.app — websites for shops, startups, charities, and companies (Ahmedabad).",
     externalUrl: "https://company-portfolio-theta-kohl.vercel.app/",
   },
+  {
+    id: "3d-scenes",
+    number: "08",
+    name: "3D Main Street",
+    subtitle: "6 Interactive 3D Web Designs (Embedded)",
+    href: "/option-8",
+    palette: ["#3A1230", "#F6A98F", "#FFB01F", "#FFF8F1"],
+    typography: "Baloo 2 + Playful 3D Scenes",
+    motionStyle: "Scroll-Driven 3D Camera & Worlds",
+    signatureElement: "Main Street Default + 5 More 3D Scenes",
+    description:
+      "Live preview of company-portfolio-3d.vercel.app starting at option-1.html (Main Street), with instant tabs for Six Sides, Colour Dust, Marble Run, Kite Day, and Open Layers.",
+    externalUrl: "https://company-portfolio-3d.vercel.app/option-1.html",
+  },
 ];

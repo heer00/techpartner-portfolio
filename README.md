@@ -22,13 +22,14 @@ Flagship website for **TechPartner**, a three-member creative technology and sof
 | `/work/[slug]` | Dedicated concept detail views (`nexora`, `flowdesk`, `aura-commerce`, `lumio`, `taskpilot`) |
 | `/about` | Studio philosophy, 3-member connected team showcase, and technology matrix |
 | `/contact` | Configurable Google Form embed (`[GOOGLE_FORM_URL]`) + direct email (`[BUSINESS_EMAIL]`) |
-| `/concepts` | Comparison hub for all 4 design directions sharing the same content |
+| `/concepts` | Comparison hub for all 8 design directions and live previews |
 | `/option-2` | **Option 02 — Monolith** (Swiss Editorial / Neo-Brutalist Gallery) |
 | `/option-3` | **Option 03 — Prism** (Spatial Aurora / Glassmorphic Lab) |
 | `/option-4` | **Option 04 — Forge** (Kinetic Terminal / Industrial Instrument) |
 | `/option-5` | **Option 05 — Float** (Scrolling Parallax & Floating Drift) |
 | `/option-6` | **Option 06 — Keynote** (Cinematic Product Launch Page) |
 | `/option-7` | **Option 07 — Vercel Concept** (Live embedded preview of `company-portfolio-theta-kohl.vercel.app`) |
+| `/option-8` | **Option 08 — 3D Main Street & 5 Scenes** (Live embedded preview of `company-portfolio-3d.vercel.app/option-1.html` through `option-6.html`) |
 | `/sitemap.xml` | Auto-generated SEO sitemap |
 | `/robots.txt` | Auto-generated robots configuration |
 

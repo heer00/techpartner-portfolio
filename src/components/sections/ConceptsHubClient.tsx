@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Globe, Layers, Play, Sparkles, Terminal, Type, Wind } from "lucide-react";
+import { ArrowUpRight, Box, Globe, Layers, Play, Sparkles, Terminal, Type, Wind } from "lucide-react";
 import { DESIGN_CONCEPTS } from "@/data/concepts";
 import { SITE_CONFIG } from "@/data/site";
 import { Reveal, SectionEyebrow } from "@/components/ui/Reveal";
@@ -15,17 +15,18 @@ const previewIcons = {
   float: Wind,
   keynote: Play,
   "vercel-live": Globe,
+  "3d-scenes": Box,
 };
 
 export function ConceptsHubClient() {
   return (
     <div className="min-h-screen bg-[#101014] pt-32 pb-28 sm:pt-40">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <SectionEyebrow index="EXPLORE" label="7 Design Directions · Compare Live" />
+        <SectionEyebrow index="EXPLORE" label="8 Design Directions · Compare Live" />
         <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5.4vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#F2F0EA]">
           One studio.{" "}
           <span className="font-serif font-normal italic text-[#A5F36B]">
-            Seven distinct
+            Eight distinct
           </span>{" "}
           creative worlds.
         </h1>
@@ -117,6 +118,12 @@ export function ConceptsHubClient() {
                             "radial-gradient(circle at 80% 20%, rgba(96,165,250,0.45), transparent 55%)",
                         }}
                       />
+                    )}
+                    {concept.id === "3d-scenes" && (
+                      <>
+                        <div className="pointer-events-none absolute -top-10 right-6 h-44 w-44 rounded-full bg-[#F6A98F]/40 blur-3xl" />
+                        <div className="pointer-events-none absolute -bottom-10 left-8 h-36 w-36 rounded-full bg-[#FFB01F]/30 blur-3xl" />
+                      </>
                     )}
 
                     <div className="relative z-10 flex items-center justify-between">
@@ -241,7 +248,7 @@ export function ConceptsHubClient() {
 
         <p className="mt-14 text-center font-mono text-[11px] text-[#6f6f79]">
           {SITE_CONFIG.tagline} — Use the floating bottom-right switcher on any page to
-          jump between all seven options.
+          jump between all eight options.
         </p>
       </div>
     </div>
