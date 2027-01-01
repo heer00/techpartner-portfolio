@@ -22,7 +22,7 @@ Flagship website for **TechPartner**, a three-member creative technology and sof
 | `/work/[slug]` | Dedicated concept detail views (`nexora`, `flowdesk`, `aura-commerce`, `lumio`, `taskpilot`) |
 | `/about` | Studio philosophy, 3-member connected team showcase, and technology matrix |
 | `/contact` | Configurable Google Form embed (`[GOOGLE_FORM_URL]`) + direct email (`[BUSINESS_EMAIL]`) |
-| `/concepts` | Comparison hub for all 10 design directions and live previews |
+| `/concepts` | Comparison hub for all 10 design directions + Semi-Final build |
 | `/option-2` | **Option 02 — Monolith** (Swiss Editorial / Neo-Brutalist Gallery) |
 | `/option-3` | **Option 03 — Prism** (Spatial Aurora / Glassmorphic Lab) |
 | `/option-4` | **Option 04 — Forge** (Kinetic Terminal / Industrial Instrument) |
@@ -32,6 +32,7 @@ Flagship website for **TechPartner**, a three-member creative technology and sof
 | `/option-8` | **Option 08 — 3D Main Street & 5 Scenes** (Live embedded preview of `company-portfolio-3d.vercel.app/option-1.html` through `option-6.html`) |
 | `/option-9` | **Option 09 — Atelier** (Light-only storyline monograph in ivory, emerald & champagne gold) |
 | `/option-10` | **Option 10 — Aurelia** (Light-only launch page in pearl, midnight sapphire, antique brass & merlot) |
+| `/semi-final` | **Semi-Final — Atelier × Prism** (Option 09 storyline layout with Option 03 dark & light Prism color options) |
 | `/sitemap.xml` | Auto-generated SEO sitemap |
 | `/robots.txt` | Auto-generated robots configuration |
 

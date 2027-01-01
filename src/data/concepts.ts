@@ -147,4 +147,17 @@ export const DESIGN_CONCEPTS: DesignConcept[] = [
     description:
       "Strictly light-theme private-client launch page pairing gallery pearl, midnight sapphire, antique brass, and deep merlot with serene unveiling motion.",
   },
+  {
+    id: "semi-final",
+    number: "SF",
+    name: "Atelier × Prism",
+    subtitle: "Semi-Final · Opt 09 Design + Opt 03 Colors",
+    href: "/semi-final",
+    palette: ["#070812", "#EEF2FA", "#38BDF8", "#A78BFA"],
+    typography: "Space Grotesk + Instrument Serif Italic",
+    motionStyle: "Scroll-Drawn Prism Thread & Floating Chapters",
+    signatureElement: "Chapter Tracker, Parallax Plates & Dual Theme",
+    description:
+      "Semi-finalist uniting Option 09's storyline monograph layout and chapter choreography with Option 03's full dark & light Prism color system (cyan, violet, and mint).",
+  },
 ];

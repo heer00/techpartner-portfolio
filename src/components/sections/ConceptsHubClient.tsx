@@ -18,6 +18,7 @@ const previewIcons = {
   "3d-scenes": Box,
   atelier: BookOpen,
   aurelia: Crown,
+  "semi-final": Sparkles,
 };
 
 const LIGHT_SWATCH_IDS = new Set(["monolith", "atelier", "aurelia"]);
@@ -26,13 +27,13 @@ export function ConceptsHubClient() {
   return (
     <div className="min-h-screen bg-[#101014] pt-32 pb-28 sm:pt-40">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <SectionEyebrow index="EXPLORE" label="10 Design Directions · Compare Live" />
+        <SectionEyebrow index="EXPLORE" label="10 Options + Semi-Final · Compare Live" />
         <h1 className="mt-5 max-w-4xl font-display text-[clamp(2.5rem,5.4vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.04em] text-[#F2F0EA]">
           One studio.{" "}
           <span className="font-serif font-normal italic text-[#A5F36B]">
-            Ten distinct
+            Ten worlds &amp;
           </span>{" "}
-          creative worlds.
+          a semi-finalist.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-[#A3A3AD] sm:text-lg">
           Every concept below showcases the exact same TechPartner story, 7 services, 5
@@ -153,6 +154,21 @@ export function ConceptsHubClient() {
                         }}
                       />
                     )}
+                    {concept.id === "semi-final" && (
+                      <>
+                        <div
+                          aria-hidden="true"
+                          className="pointer-events-none absolute inset-0 opacity-35"
+                          style={{
+                            backgroundImage:
+                              "linear-gradient(to right, rgba(167,139,250,0.16) 1px, transparent 1px)",
+                            backgroundSize: "20% 100%",
+                          }}
+                        />
+                        <div className="pointer-events-none absolute -top-10 left-8 h-40 w-40 rounded-full bg-[#38BDF8]/32 blur-3xl" />
+                        <div className="pointer-events-none absolute -right-8 -bottom-10 h-44 w-44 rounded-full bg-[#A78BFA]/30 blur-3xl" />
+                      </>
+                    )}
 
                     <div className="relative z-10 flex items-center justify-between">
                       <span
@@ -168,7 +184,9 @@ export function ConceptsHubClient() {
                         }}
                       >
                         <Icon className="h-3 w-3" style={{ color: concept.palette[2] }} />
-                        <span>Option {concept.number}</span>
+                        <span>
+                          {concept.number === "SF" ? "Semi-Final" : `Option ${concept.number}`}
+                        </span>
                       </span>
 
                       <div className="flex -space-x-1.5">
@@ -216,7 +234,8 @@ export function ConceptsHubClient() {
                             concept.id === "monolith" ||
                             concept.id === "prism" ||
                             concept.id === "atelier" ||
-                            concept.id === "aurelia"
+                            concept.id === "aurelia" ||
+                            concept.id === "semi-final"
                               ? "#FFFFFF"
                               : "#0B0B0E",
                         }}
@@ -265,7 +284,9 @@ export function ConceptsHubClient() {
                       <span>
                         {concept.isCurrentDefault
                           ? "Open Default Flagship"
-                          : `Launch Option ${concept.number}`}
+                          : concept.number === "SF"
+                            ? "Launch Semi-Final"
+                            : `Launch Option ${concept.number}`}
                       </span>
                       <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </div>
@@ -278,7 +299,7 @@ export function ConceptsHubClient() {
 
         <p className="mt-14 text-center font-mono text-[11px] text-[#6f6f79]">
           {SITE_CONFIG.tagline} — Use the floating bottom-right switcher on any page to
-          jump between all ten options.
+          jump between all options and the Semi-Final build.
         </p>
       </div>
     </div>

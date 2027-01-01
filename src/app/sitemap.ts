@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/option-8",
     "/option-9",
     "/option-10",
+    "/semi-final",
   ].map(
     (route) => ({
       url: `${SITE_CONFIG.url}${route}`,
